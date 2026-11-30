@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/PIKY-505"><img src="https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github&logoColor=ff0000" alt="GitHub" /></a>
-  <a href="https://github.com/PIKY-505/WEB-PIKY-505"><img src="https://img.shields.io/badge/Portfolio-Online-000000?style=for-the-badge&logo=googlechrome&logoColor=ff0000" alt="Portfolio" /></a>
+  <a href="[https://github.com/PIKY-505/WEB-PIKY-505](https://piky-505.github.io/WEB-PIKY-505/)"><img src="https://img.shields.io/badge/Portfolio-Online-000000?style=for-the-badge&logo=googlechrome&logoColor=ff0000" alt="Portfolio" /></a>
 </p>
 
 ---
