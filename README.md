@@ -44,6 +44,7 @@
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=ff0000" alt="Linux" />
   <img src="https://img.shields.io/badge/Fedora-000000?style=for-the-badge&logo=fedora&logoColor=ff0000" alt="Fedora" />
   <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=ff0000" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=ff0000" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=ff0000" alt="Bash" />
 </p>
 
@@ -78,6 +79,10 @@
 * **[Autonomous Agentic Bug Bounty Framework (FSM Engine v2)](https://github.com/PIKY-505/Agent-Bug-Bounty)**  
   AI-driven vulnerability assessment and automated security research system built on an AsyncIO Finite State Machine (FSM v2) and bounded ReAct tool-calling loops over 19 red-team CLI tools. Features dynamic asset harvesting, sample-floor WAF circuit breakers, Model Context Protocol (MCP) threat intelligence, and deterministic CVSS v3.1 calculations.  
   * *Stack: Python 3.12, AsyncIO, ReAct / LLM Agents, Model Context Protocol (MCP), Security Tooling*
+
+* **[mini-nortelog-k8s](https://github.com/PIKY-505/mini-nortelog-k8s)**  
+  Kubernetes portfolio project: a fictional logistics company's services (nginx, whoami, PostgreSQL with a persistent volume, Adminer) on a local k3d cluster with 1 server and 2 agents, published through a Traefik Ingress. Fully declarative with Kustomize, driven by a Makefile, and deployed to a fresh k3d cluster by GitHub Actions on every push.  
+  * *Stack: Kubernetes, k3d / K3s, Traefik, PostgreSQL, Kustomize, Make, GitHub Actions*
 
 * **[FXSound_For_Linux](https://github.com/PIKY-505/FXSound_For_Linux)**  
   Audio DSP tuning and enhanced user interface for Linux (optimized for Fedora Workstation), providing top-bar desktop controls and real-time audio presets.  
