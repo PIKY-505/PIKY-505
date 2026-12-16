@@ -1,17 +1,23 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="PIKY-505: network systems administration and cybersecurity" />
+  <img src="assets/header.svg" width="100%" alt="PIKY-505: Adrián Piqueras, systems administration and cybersecurity" />
 </p>
 
 <p align="center">
   <a href="https://piky-505.github.io/WEB-PIKY-505/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/adri%C3%A1n-piqueras-rold%C3%A1n-06612a2a1">LinkedIn</a> ·
   <a href="https://github.com/PIKY-505?tab=repositories">Repositories</a>
 </p>
 
 ## About
 
-I'm studying Network Computer Systems Administration (ASIR) and spend most of my free time on security.
-I like the blue side as much as the red one: running attacks in a lab, watching what the telemetry shows, and turning that into detection rules.
-Daily driver is Fedora, and there's a homelab behind most of what I build.
+I'm Adrián, a sysadmin in training from Madrid.
+I finished the SMIR vocational degree in 2025 and I'm now in ASIR at XTART, alongside the cybersecurity specialist program that XTART runs with Accenture (AWS and environment hardening).
+
+My first real sysadmin work was an internship at Metro Ligero Oeste in 2025: maintaining systems and user access, monitoring performance, rolling out OS and app updates, backups, disk cloning, VPN setup and recovering deleted files.
+
+Outside class I lean toward security on both sides. I run attacks in a lab, look at what the telemetry catches, and turn that into detection rules. Daily driver is Fedora, with a homelab behind most of what I build.
+
+Spanish (native) · English (B1)
 
 ## Projects
 
@@ -27,6 +33,8 @@ Coursework: [TROYANET](https://github.com/PIKY-505/TROYANET) · [Red-XTART](http
 
 ## Stack
 
-- **Systems:** Linux (Fedora), Bash, Docker, Kubernetes, Git
-- **Security:** detection engineering, purple teaming, Sigma, YARA
-- **Dev and data:** Python, FastAPI, JavaScript, HTML/CSS, ClickHouse
+- **Systems:** Linux (Fedora), Windows Server, Active Directory, Bash, Docker, Kubernetes
+- **Cloud and networking:** AWS, VPNs, Packet Tracer
+- **Security:** detection engineering, purple teaming, ethical hacking, Sigma, YARA
+- **Backup and recovery:** Clonezilla, Hiren's Boot, Ventoy, SystemRescue
+- **Dev and data:** Python, FastAPI, JavaScript, HTML/CSS, Git, MySQL, MariaDB, ClickHouse
