@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PIKY-505: network systems administration and cybersecurity">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ff1a1a" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff1a1a" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff1a1a" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ff1a1a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="body"><rect x="20" y="56" width="1160" height="224" rx="0"/></clipPath>
+    <clipPath id="line"><rect x="86" y="200" width="460" height="48"/></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .dim { fill: #6b6b73; }
+    .red { fill: #ff1a1a; }
+    .txt { fill: #e8e8ea; }
+
+    /* background scanline */
+    .scan { animation: scan 7s linear infinite; }
+    @keyframes scan { from { transform: translateY(-120px); } to { transform: translateY(300px); } }
+
+    /* glitch on the name */
+    .g1, .g2 { opacity: 0; }
+    .g1 { fill: #ff1a1a; animation: g1 5s steps(1) infinite; }
+    .g2 { fill: #8a8a93; animation: g2 5s steps(1) infinite; }
+    @keyframes g1 {
+      0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+      89% { opacity: .9; transform: translate(-4px, 1px); }
+      91% { opacity: .9; transform: translate(3px, -1px); }
+      93% { opacity: 0; }
+    }
+    @keyframes g2 {
+      0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+      89% { opacity: .7; transform: translate(4px, -1px); }
+      91% { opacity: .7; transform: translate(-3px, 2px); }
+      93% { opacity: 0; }
+    }
+
+    /* rotating roles: 4 slots of 4s on a 16s loop */
+    .role { opacity: 0; animation: slot 16s steps(1) infinite; }
+    .r1 { animation-delay: 0s; }
+    .r2 { animation-delay: -12s; }
+    .r3 { animation-delay: -8s; }
+    .r4 { animation-delay: -4s; }
+    @keyframes slot { 0% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
+
+    .cover { animation-duration: 16s; animation-iteration-count: infinite; }
+    .r1 .cover { animation-name: t1; animation-delay: 0s; }
+    .r2 .cover { animation-name: t2; animation-delay: -12s; }
+    .r3 .cover { animation-name: t3; animation-delay: -8s; }
+    .r4 .cover { animation-name: t4; animation-delay: -4s; }
+    @keyframes t1 { 0% { transform: translateX(0); animation-timing-function: steps(28); } 11% { transform: translateX(370px); } 20% { transform: translateX(370px); animation-timing-function: steps(28); } 24%, 100% { transform: translateX(0); } }
+    @keyframes t2 { 0% { transform: translateX(0); animation-timing-function: steps(21); } 9% { transform: translateX(277px); } 20% { transform: translateX(277px); animation-timing-function: steps(21); } 24%, 100% { transform: translateX(0); } }
+    @keyframes t3 { 0% { transform: translateX(0); animation-timing-function: steps(14); } 7% { transform: translateX(185px); } 20% { transform: translateX(185px); animation-timing-function: steps(14); } 24%, 100% { transform: translateX(0); } }
+    @keyframes t4 { 0% { transform: translateX(0); animation-timing-function: steps(25); } 10% { transform: translateX(330px); } 20% { transform: translateX(330px); animation-timing-function: steps(25); } 24%, 100% { transform: translateX(0); } }
+
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    /* status log on the right */
+    .log { animation: fade .5s ease-out both; }
+    .l1 { animation-delay: .4s; } .l2 { animation-delay: .9s; } .l3 { animation-delay: 1.4s; } .l4 { animation-delay: 1.9s; }
+    @keyframes fade { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+    .dot { animation: blink 1.2s steps(1) infinite; }
+    .d2 { animation-delay: .4s; } .d3 { animation-delay: .8s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .r1 { opacity: 1; }
+      .r1 .cover { transform: translateX(370px); }
+      .scan { display: none; }
+    }
+  </style>
+
+  <!-- window -->
+  <rect x="20" y="20" width="1160" height="260" rx="12" fill="#0a0a0c" stroke="#3a0d0d"/>
+  <g clip-path="url(#body)">
+    <rect x="20" y="56" width="1160" height="224" fill="url(#grid)" opacity="0.05"/>
+  </g>
+  <path d="M32 20h1136a12 12 0 0 1 12 12v24H20V32a12 12 0 0 1 12-12z" fill="#131316"/>
+  <line x1="20" y1="56" x2="1180" y2="56" stroke="#3a0d0d"/>
+  <circle cx="46" cy="38" r="6" fill="#ff1a1a"/>
+  <circle cx="66" cy="38" r="6" fill="#5c1414"/>
+  <circle cx="86" cy="38" r="6" fill="#2b2b30"/>
+  <text x="600" y="43" text-anchor="middle" class="mono dim" font-size="14">piky@raven: ~</text>
+
+  <!-- left: name + whoami -->
+  <text x="60" y="98" class="mono dim" font-size="16"><tspan class="red">$</tspan> cat /etc/motd</text>
+
+  <g class="mono" font-size="76" font-weight="700" letter-spacing="2">
+    <text x="58" y="176" class="g2">PIKY-505</text>
+    <text x="58" y="176" class="g1">PIKY-505</text>
+    <text x="58" y="176" class="txt">PIKY-505</text>
+  </g>
+
+  <text x="60" y="232" class="mono red" font-size="22">❯</text>
+  <g class="mono" font-size="22" clip-path="url(#line)">
+    <g class="role r1">
+      <text x="90" y="232" class="txt" textLength="370" lengthAdjust="spacing">network systems admin (ASIR)</text>
+      <g class="cover"><rect x="90" y="208" width="420" height="32" fill="#0a0a0c"/><rect class="cursor" x="91" y="212" width="11" height="25" fill="#ff1a1a"/></g>
+    </g>
+    <g class="role r2">
+      <text x="90" y="232" class="txt" textLength="277" lengthAdjust="spacing">detection engineering</text>
+      <g class="cover"><rect x="90" y="208" width="420" height="32" fill="#0a0a0c"/><rect class="cursor" x="91" y="212" width="11" height="25" fill="#ff1a1a"/></g>
+    </g>
+    <g class="role r3">
+      <text x="90" y="232" class="txt" textLength="185" lengthAdjust="spacing">purple teaming</text>
+      <g class="cover"><rect x="90" y="208" width="420" height="32" fill="#0a0a0c"/><rect class="cursor" x="91" y="212" width="11" height="25" fill="#ff1a1a"/></g>
+    </g>
+    <g class="role r4">
+      <text x="90" y="232" class="txt" textLength="330" lengthAdjust="spacing">linux internals &amp; homelab</text>
+      <g class="cover"><rect x="90" y="208" width="420" height="32" fill="#0a0a0c"/><rect class="cursor" x="91" y="212" width="11" height="25" fill="#ff1a1a"/></g>
+    </g>
+  </g>
+
+  <!-- right: status log -->
+  <line x1="740" y1="82" x2="740" y2="252" stroke="#2a0b0b"/>
+  <g class="mono" font-size="15">
+    <text x="770" y="110" class="log l1"><tspan class="dim">[</tspan><tspan class="red"> ok </tspan><tspan class="dim">]</tspan><tspan class="txt"> fedora workstation up</tspan></text>
+    <text x="770" y="145" class="log l2"><tspan class="dim">[</tspan><tspan class="red"> ok </tspan><tspan class="dim">]</tspan><tspan class="txt"> telemetry → clickhouse</tspan></text>
+    <text x="770" y="180" class="log l3"><tspan class="dim">[</tspan><tspan class="red"> ok </tspan><tspan class="dim">]</tspan><tspan class="txt"> sigma + yara rules loaded</tspan></text>
+    <text x="770" y="215" class="log l4"><tspan class="dim">[</tspan><tspan class="txt"> .. </tspan><tspan class="dim">]</tspan><tspan class="txt"> hunting</tspan><tspan class="red dot d1">.</tspan><tspan class="red dot d2">.</tspan><tspan class="red dot d3">.</tspan></text>
+  </g>
+  <g clip-path="url(#body)" pointer-events="none">
+    <rect class="scan" x="20" y="0" width="1160" height="120" fill="url(#scan)"/>
+  </g>
+</svg>
