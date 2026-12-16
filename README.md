@@ -21,12 +21,13 @@ Spanish (native) · English (B1)
 
 ## Projects
 
-| Project                                                                | What it is                                                                                                                                               | Stack                                            |
-| ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
-| **AETHER** · _private_                                                 | Purple team hub for Fedora. Runs adversary emulation, collects the resulting telemetry, measures time to detect and drafts Sigma and YARA rules from it. | Python 3.12, FastAPI, NATS JetStream, ClickHouse |
-| **Agentic Bug Bounty Framework** · _private_                           | Async state machine that drives 19 recon and red-team CLI tools through a bounded ReAct loop, with WAF circuit breakers and CVSS 3.1 scoring.            | Python 3.12, AsyncIO, LLM agents, MCP            |
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **Agentic Bug Bounty Framework** · _private_ | Async state machine that drives 19 recon and red-team CLI tools through a bounded ReAct loop, with WAF circuit breakers and CVSS 3.1 scoring. | Python 3.12, AsyncIO, LLM agents, MCP |
+| **AETHER** · _private_ | Purple team hub for Fedora. Runs adversary emulation, collects the resulting telemetry, measures time to detect and drafts Sigma and YARA rules from it. | Python 3.12, FastAPI, NATS JetStream, ClickHouse |
+| [**WEB-PIKY-505**](https://github.com/PIKY-505/WEB-PIKY-505) | My portfolio, with a WebGL background. | JavaScript, WebGL, HTML, CSS |
 | [**Proyecto Intermodular (Rehabia)**](https://github.com/PIKY-505/Proyecto-Intermodular-ASIR-2) | Team project (3 people): audit and redesign of a clinic's network. VLAN segmentation, WireGuard VPN, OpenLDAP identities, PostgreSQL 16 database, Samba file server and a 3-2-1 encrypted backup plan. | Bash, nftables, WireGuard, OpenLDAP, PostgreSQL, Samba |
-| [**WEB-PIKY-505**](https://github.com/PIKY-505/WEB-PIKY-505)           | My portfolio, with a WebGL background.                                                                                                                   | JavaScript, WebGL, HTML, CSS                     |
+| [**mini-nortelog-k8s**](https://github.com/PIKY-505/mini-nortelog-k8s) | nginx, whoami, PostgreSQL, Adminer and a Traefik ingress on a local k3d cluster, driven by a Makefile and checked in CI. | Kubernetes (k3d), Traefik, Make, GitHub Actions |
 
 Coursework: [TROYANET](https://github.com/PIKY-505/TROYANET) · [Red-XTART](https://github.com/PIKY-505/Red-XTART) · [Geo-s-Corp](https://github.com/PIKY-505/Geo-s-Corp)
 
