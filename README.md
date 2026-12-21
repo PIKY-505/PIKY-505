@@ -23,7 +23,7 @@ Spanish (native) · English (B1)
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **Agentic Bug Bounty Framework** · _private_ | Async state machine that drives 19 recon and red-team CLI tools through a bounded ReAct loop, with WAF circuit breakers and CVSS 3.1 scoring. | Python 3.12, AsyncIO, LLM agents, MCP |
+| **ALLMIND** · _private_ | Bug bounty system in one monorepo. RECON is an async state machine that drives 19 recon CLI tools through a bounded ReAct loop, with WAF circuit breakers and CVSS 3.1 scoring; ARTEX runs the active phase in a sandbox behind human approval; VAULT keeps runs and methodologies. | Python 3.12, AsyncIO, LLM agents, MCP, Docker |
 | **AETHER** · _private_ | Purple team hub for Fedora. Runs adversary emulation, collects the resulting telemetry, measures time to detect and drafts Sigma and YARA rules from it. | Python 3.12, FastAPI, NATS JetStream, ClickHouse |
 | [**WEB-PIKY-505**](https://github.com/PIKY-505/WEB-PIKY-505) | My portfolio, with a WebGL background. | JavaScript, WebGL, HTML, CSS |
 | [**Proyecto Intermodular (Rehabia)**](https://github.com/PIKY-505/Proyecto-Intermodular-ASIR-2) | Team project (3 people): audit and redesign of a clinic's network. VLAN segmentation, WireGuard VPN, OpenLDAP identities, PostgreSQL 16 database, Samba file server and a 3-2-1 encrypted backup plan. | Bash, nftables, WireGuard, OpenLDAP, PostgreSQL, Samba |
